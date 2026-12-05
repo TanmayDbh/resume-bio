@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Tanmay Vinayak Deshbhandari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+  <h1>Contact</h1>
+
+  <form id="contact">
+    <label for="name">Name</label>
+    <input id="name">
+    <div class="err" id="e-name"></div>
+
+    <label for="email">Email</label>
+    <input id="email" type="email">
+    <div class="err" id="e-email"></div>
+
+    <label for="msg">Message</label>
+    <textarea id="msg" rows="5"></textarea>
+    <div class="err" id="e-msg"></div>
+
+    <button type="submit">Send message</button>
+    <div id="ok"></div>
+  </form>
+  </main>
+  <footer>&copy; 2026 Tanmay Vinayak Deshbhandari</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
